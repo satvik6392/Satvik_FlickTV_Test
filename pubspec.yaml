@@ -1,0 +1,27 @@
+name: satvik_flicktv_test
+description: "Satvik FlickTV Test"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  confetti: ^0.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/wallet.png
+    - assets/step1.png
+    - assets/step2.png
+    - assets/step3.png
+    - assets/gift.png
